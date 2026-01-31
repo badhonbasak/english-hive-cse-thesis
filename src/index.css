@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat&family=Lato:ital,wght@0,400;0,700;0,900;1,700&family=Lobster&family=Open+Sans&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Shadows+Into+Light&family=Work+Sans&family=Zeyada&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Italianno&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+.container {
+  @apply max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8
+}
+
+.drawer-side a {
+  /* background-color: transparent; */
+  @apply px-5 py-2 font-semibold text-gray-700;
+}
+.drawer-side a:hover {
+  /* background-color: transparent; */
+  @apply text-[#8ED0A3];
+}
+
+.drawer-side a.active {
+  color: #1cb0f8;
+  /* color: #fff !important; */
+  @apply bg-[#DDF4FF] rounded-sm;
+  box-shadow: 0 0 0 2px #84d8ff;
+  color: #1cb0f8;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* font  */
+.fontLobster {
+  font-family: "Italianno", cursive;
+}
+.fontKalam {
+  font-family: "Kalam", cursive;
+}
+.fontYellowtail {
+  font-family: "Yellowtail", cursive;
+}
+
+
+.text-gradient {
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, #543cbe, #f1a5ef, #f8ff95);
+}
+
+/* grammar styles  */
+
+.grammar .title {
+  @apply text-2xl border-b-2 w-fit font-medium text-gray-800 mt-4;
+}
+.grammar .type-title {
+  @apply text-xl bg-green-400 px-3 py-2 rounded w-fit font-medium text-gray-100 mt-10 tracking-wide;
+}
+.grammar .desc {
+  @apply text-base text-[#252525] mt-4;
+}
+.grammar .desc2 {
+  @apply text-base text-[#252525] mt-3;
+}
+.grammar ul li {
+  list-style-type: circle;
+  cursor: default;
+  margin-left: 3rem;
+  margin-top: 1rem;
+}
+.grammar .types {
+  @apply text-xl tracking-wider text-orange-700 ml-3 w-fit underline flex items-center mt-3 hover:cursor-pointer hover:text-orange-500 transition duration-200;
+}
+.grammar .types-icon {
+  @apply text-gray-700 mt-1 pr-2;
+}
+.grammar .ex {
+  @apply mt-5 font-bold;
+}
+.grammar .note {
+  @apply text-base text-[#252525] mt-3 p-3 bg-blue-100;
+}
+
+.defaultBtn {
+  @apply bg-gradient-to-r from-[#95d3a2] to-[#359fac] text-white px-4 py-2 rounded-lg font-semibold hover:from-[#359fac] hover:to-[#95d3a2] transition duration-300 flex items-center justify-center;
+}
